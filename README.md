@@ -22,7 +22,7 @@ A simple command-line Hangman game built using Python. The player must guess a r
 
 1. Clone this repository:
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   [git clone YOUR_REPOSITORY_URL](https://github.com/aarjav-27/Hangman-game/blob/main/README.md)
    ```
 
 2. Open the project folder:
